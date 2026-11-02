@@ -12,23 +12,23 @@
 
 ---
 
-## 👋 Welcome
+## Welcome
 
 Awesome Links brings useful tools, libraries, learning resources, repositories, apps, and design inspiration together in one collection. This wiki is the official documentation of the project: it explains what the project is, how it is organized, and how to help keep it useful.
 
 > **Quick start:** Browse the [README](https://github.com/nikomarinovic/awesome-links#readme) for the collection, or jump to the [Contribution Guide](Contribution-Guide) to add your own find.
 
-## 📚 Documentation
+## Documentation
 
-- 🌟 **[About Awesome Links](About-Awesome-Links)** — mission, goals, and philosophy.
-- 🗂️ **[Categories Guide](Categories-Guide)** — browse the categories and learn where each resource belongs.
-- 🤝 **[Contribution Guide](Contribution-Guide)** — suggest a resource, report a problem, or contribute.
-- ✅ **[Quality Standards](Quality-Standards)** — what makes a resource useful and trustworthy.
-- ⚙️ **[Automation](Automation)** — how checks, bots, and releases work.
-- 🚀 **[Release History](Release-History)** — published versions and notable changes.
-- 🛡️ **[Code of Conduct & Security](Code-of-Conduct-and-Security)** — community expectations and private security reporting.
+- <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23D6A84F" width="22" height="22" alt="" align="absmiddle"> **[About Awesome Links](About-Awesome-Links)** — mission, goals, and philosophy.
+- <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%234493F8" width="22" height="22" alt="" align="absmiddle"> **[Categories Guide](Categories-Guide)** — browse the categories and learn where each resource belongs.
+- <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%2356D364" width="22" height="22" alt="" align="absmiddle"> **[Contribution Guide](Contribution-Guide)** — suggest a resource, report a problem, or contribute.
+- <img src="https://api.iconify.design/lucide/badge-check.svg?color=%23F778BA" width="22" height="22" alt="" align="absmiddle"> **[Quality Standards](Quality-Standards)** — what makes a resource useful and trustworthy.
+- <img src="https://api.iconify.design/lucide/workflow.svg?color=%23A78BFA" width="22" height="22" alt="" align="absmiddle"> **[Automation](Automation)** — how checks, bots, and releases work.
+- <img src="https://api.iconify.design/lucide/clock-3.svg?color=%2339C5CF" width="22" height="22" alt="" align="absmiddle"> **[Release History](Release-History)** — published versions and notable changes.
+- <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F85149" width="22" height="22" alt="" align="absmiddle"> **[Code of Conduct & Security](Code-of-Conduct-and-Security)** — community expectations and private security reporting.
 
-## 🔗 Project links
+## Project links
 
 - [Browse the collection](https://github.com/nikomarinovic/awesome-links#readme)
 - [Open the repository](https://github.com/nikomarinovic/awesome-links)

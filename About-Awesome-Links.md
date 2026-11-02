@@ -1,4 +1,4 @@
-# 🌟 About Awesome Links
+# <img src="https://api.iconify.design/lucide/sparkles.svg?color=%23D6A84F" width="26" height="26" alt="" align="absmiddle"> About Awesome Links
 
 ## Mission
 

@@ -1,4 +1,4 @@
-# 🤝 Contribution Guide
+# <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%2356D364" width="26" height="26" alt="" align="absmiddle"> Contribution Guide
 
 There are three ways to help: suggest a resource, report a problem, or submit a pull request.
 

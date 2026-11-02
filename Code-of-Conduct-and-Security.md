@@ -1,4 +1,4 @@
-# 🛡️ Code of Conduct & Security
+# <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F85149" width="26" height="26" alt="" align="absmiddle"> Code of Conduct & Security
 
 ## Code of Conduct
 

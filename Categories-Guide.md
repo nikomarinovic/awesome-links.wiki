@@ -1,4 +1,4 @@
-# 🗂️ Categories Guide
+# <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%234493F8" width="26" height="26" alt="" align="absmiddle"> Categories Guide
 
 Resources in the [README](https://github.com/nikomarinovic/awesome-links#readme) are grouped into categories. This page explains each one and how to choose the right one.
 

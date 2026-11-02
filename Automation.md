@@ -1,4 +1,4 @@
-# ⚙️ Automation
+# <img src="https://api.iconify.design/lucide/workflow.svg?color=%23A78BFA" width="26" height="26" alt="" align="absmiddle"> Automation
 
 Awesome Links uses automation to keep contributing fast and the collection consistent. This page describes the main parts.
 

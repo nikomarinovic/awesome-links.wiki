@@ -1,4 +1,4 @@
-# 🚀 Release History
+# <img src="https://api.iconify.design/lucide/clock-3.svg?color=%2339C5CF" width="26" height="26" alt="" align="absmiddle"> Release History
 
 Published releases of Awesome Links, newest first. Each version links to its official release notes.
 

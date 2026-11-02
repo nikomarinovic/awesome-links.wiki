@@ -1,4 +1,4 @@
-# ✅ Quality Standards
+# <img src="https://api.iconify.design/lucide/badge-check.svg?color=%23F778BA" width="26" height="26" alt="" align="absmiddle"> Quality Standards
 
 Every resource in Awesome Links should be useful, working, and clearly described. This page explains how that is judged.
 
