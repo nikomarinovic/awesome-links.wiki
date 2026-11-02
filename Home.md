@@ -20,15 +20,13 @@ Awesome Links brings useful tools, libraries, learning resources, repositories, 
 
 ## Documentation
 
-| Page | What you will find |
-| --- | --- |
-| [About Awesome Links](About-Awesome-Links) | Mission, goals, philosophy, and what sets the project apart. |
-| [Categories Guide](Categories-Guide) | All categories explained, plus the rules for categorizing a resource. |
-| [Contribution Guide](Contribution-Guide) | How to suggest a resource, open an issue, or submit a pull request. |
-| [Quality Standards](Quality-Standards) | Quality criteria, link checks, and how resources are accepted. |
-| [Automation](Automation) | How the bot, automated checks, and release workflow work. |
-| [Release History](Release-History) | Version history and notable changes. |
-| [Code of Conduct & Security](Code-of-Conduct-and-Security) | Community rules and how to report security problems. |
+- <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/layers.svg" width="22" height="22" alt="" align="absmiddle"> **[About Awesome Links](About-Awesome-Links)** — mission, goals, and philosophy.
+- <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/brain-circuit.svg" width="22" height="22" alt="" align="absmiddle"> **[Categories Guide](Categories-Guide)** — browse the categories and learn where each resource belongs.
+- <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/users.svg" width="22" height="22" alt="" align="absmiddle"> **[Contribution Guide](Contribution-Guide)** — suggest a resource, report a problem, or contribute.
+- <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/code-xml.svg" width="22" height="22" alt="" align="absmiddle"> **[Quality Standards](Quality-Standards)** — what makes a resource useful and trustworthy.
+- <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/code-xml.svg" width="22" height="22" alt="" align="absmiddle"> **[Automation](Automation)** — how checks, bots, and releases work.
+- <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/layers.svg" width="22" height="22" alt="" align="absmiddle"> **[Release History](Release-History)** — published versions and notable changes.
+- <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/users.svg" width="22" height="22" alt="" align="absmiddle"> **[Code of Conduct & Security](Code-of-Conduct-and-Security)** — community expectations and private security reporting.
 
 ## Project links
 

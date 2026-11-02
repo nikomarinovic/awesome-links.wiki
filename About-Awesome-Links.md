@@ -1,4 +1,4 @@
-# About Awesome Links
+# <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/layers.svg" width="26" height="26" alt="" align="absmiddle"> About Awesome Links
 
 ## Mission
 

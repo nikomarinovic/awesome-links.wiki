@@ -1,4 +1,4 @@
-# Contribution Guide
+# <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/users.svg" width="26" height="26" alt="" align="absmiddle"> Contribution Guide
 
 There are three ways to help: suggest a resource, report a problem, or submit a pull request.
 

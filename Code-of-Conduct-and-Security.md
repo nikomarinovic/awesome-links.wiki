@@ -1,4 +1,4 @@
-# Code of Conduct & Security
+# <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/users.svg" width="26" height="26" alt="" align="absmiddle"> Code of Conduct & Security
 
 ## Code of Conduct
 
