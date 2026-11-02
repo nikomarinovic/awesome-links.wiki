@@ -42,24 +42,58 @@ Before submitting, check that the link works and the resource is not already in 
 
 Pick the closest existing section. If a resource could fit more than one, choose the one where readers are most likely to look for it.
 
-- **AI** — AI tools and resources.
-- **Developer** — developer resources and its subcategories.
-- **Developer Utilities** — everyday development, debugging, and workflow tools.
-- **APIs & Backend** — APIs, backend platforms, and services.
-- **Maps** — mapping tools and resources.
-- **Testing & Prototyping** — testing, experimentation, and prototyping tools.
-- **UI & Design** — interface and design resources and its subcategories.
-- **UI Components** — component libraries and interface building blocks.
-- **Design Inspiration** — design galleries, examples, and visual references.
-- **Colors** — color palettes, generators, and gradients.
-- **Animation & Motion** — animation and motion design tools or resources.
-- **Fonts & Typography** — typefaces, font tools, and typography resources.
-- **Design Tools** — tools for making or managing visual assets.
-- **Learning & Documentation** — courses, tutorials, references, and documentation.
-- **Certificates** — training, credentials, and certification resources.
-- **Repositories** — useful GitHub repositories.
-- **Apps** — noteworthy applications and products.
-- **Miscellaneous** — useful resources that do not fit another category.
+<img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/brain-circuit.svg" width="22" height="22" alt="AI category icon" align="absmiddle"> **AI**  
+<sub>AI tools, assistants, and creative workflows.</sub>
+
+- [AI](https://github.com/nikomarinovic/awesome-links#ai)
+
+---
+
+<img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/code-xml.svg" width="22" height="22" alt="Development category icon" align="absmiddle"> **Development**  
+<sub>Tools and services for building, testing, and shipping software.</sub>
+
+- [Developer](https://github.com/nikomarinovic/awesome-links#developer)
+  - [Developer Utilities](https://github.com/nikomarinovic/awesome-links#developer-utilities)
+  - [APIs & Backend](https://github.com/nikomarinovic/awesome-links#apis--backend)
+  - [Maps](https://github.com/nikomarinovic/awesome-links#maps)
+  - [Testing & Prototyping](https://github.com/nikomarinovic/awesome-links#testing--prototyping)
+
+---
+
+<img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/palette.svg" width="22" height="22" alt="Design category icon" align="absmiddle"> **Design**  
+<sub>Interfaces, visual inspiration, and creative tools.</sub>
+
+- [UI & Design](https://github.com/nikomarinovic/awesome-links#ui--design)
+  - [UI Components](https://github.com/nikomarinovic/awesome-links#ui-components)
+  - [Design Inspiration](https://github.com/nikomarinovic/awesome-links#design-inspiration)
+  - [Colors](https://github.com/nikomarinovic/awesome-links#colors)
+  - [Animation & Motion](https://github.com/nikomarinovic/awesome-links#animation--motion)
+  - [Fonts & Typography](https://github.com/nikomarinovic/awesome-links#fonts--typography)
+  - [Design Tools](https://github.com/nikomarinovic/awesome-links#design-tools)
+
+---
+
+<img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/graduation-cap.svg" width="22" height="22" alt="Learning category icon" align="absmiddle"> **Learning**  
+<sub>Courses, documentation, and professional credentials.</sub>
+
+- [Learning & Documentation](https://github.com/nikomarinovic/awesome-links#learning--documentation)
+- [Certificates](https://github.com/nikomarinovic/awesome-links#certificates)
+
+---
+
+<img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/layers.svg" width="22" height="22" alt="Resources category icon" align="absmiddle"> **Resources**  
+<sub>Useful repositories, apps, and other finds.</sub>
+
+- [Repositories](https://github.com/nikomarinovic/awesome-links#repositories)
+- [Apps](https://github.com/nikomarinovic/awesome-links#apps)
+- [Miscellaneous](https://github.com/nikomarinovic/awesome-links#miscellaneous)
+
+---
+
+<img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/users.svg" width="22" height="22" alt="Community category icon" align="absmiddle"> **Community**  
+<sub>People who help grow this collection.</sub>
+
+- [Contributors](https://github.com/nikomarinovic/awesome-links#contributors)
 
 ## Report a broken link
 
