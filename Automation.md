@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/nikomarinovic/awesome-links/main/.github/icons/code-xml.svg" width="26" height="26" alt="" align="absmiddle"> Automation
+# ⚙️ Automation
 
 Awesome Links uses automation to keep contributing fast and the collection consistent. This page describes the main parts.
 
